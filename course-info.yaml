@@ -1,0 +1,20 @@
+type: hyperskill
+title: Tetris with Java
+language: English
+summary: "<p>Tetris is one of the best-selling video game franchises of all time.\
+  \ You know the rules. Move and rotate blocks of various shapes to fill the empty\
+  \ space on the screen. Fill horizontal rows with the blocks to continue the gameplay.\
+  \ The game is over when there is no free space on the screen.<strong> </strong>In\
+  \ this project, you will practice concepts frequently tested in technical interviews\
+  \ at top tech companies.</p>"
+programming_language: Java
+programming_language_version: 11
+content:
+  - Tetris with Java
+additional_files:
+  - name: build.gradle
+    visible: true
+  - name: settings.gradle
+    visible: true
+mode: Study
+yaml_version: 5

@@ -1,0 +1,25 @@
+type: edu
+files:
+  - name: src/tetris/Main.java
+    visible: true
+    learner_created: false
+  - name: src/tetris/Tetris.java
+    visible: true
+    learner_created: false
+  - name: src/tetris/Piece.java
+    visible: true
+    learner_created: false
+  - name: src/tetris/Grid.java
+    visible: true
+    learner_created: false
+  - name: test/TetrisTest.java
+    learner_created: false
+  - name: src/tetris/GridUtilities.java
+    visible: true
+    learner_created: true
+  - name: src/tetris/Pieces.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/339/stages/1999/implement#comment
+status: Solved
+record: -1

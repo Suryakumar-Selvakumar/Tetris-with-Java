@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="25">
+      <module name="Tetris_with_Java.Tetris_with_Java-task-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-classes-java-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-classes-java.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-generated-sources-annotationProcessor-java-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-generated-sources-annotationProcessor-java.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-generated-sources-headers-java-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-generated-sources-headers-java.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-reports-tests-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-reports-tests.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-test-results-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-test-results.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-tmp-bin.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task-build-tmp.main" target="23" />
+      <module name="Tetris_with_Java.Tetris_with_Java-task.main" target="23" />
+      <module name="Tetris_with_Java.util.main" target="23" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
